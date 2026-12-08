@@ -32,6 +32,12 @@ the next engineering problem arrived.
 
 This framework grew from that need.
 
+## Documentation
+
+| Document | Description |
+|---|---|
+| [System Architecture](docs/architecture.md) | Architectural layers, component responsibilities, design decisions, knowledge architecture, and engineering trade-offs |
+
 ## Engineering Philosophy
 
 The framework is built around several principles:
